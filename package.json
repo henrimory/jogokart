@@ -1,0 +1,33 @@
+{
+  "name": "jogokart",
+  "version": "1.0.0",
+  "description": "Super Mario Kart Arcade - Vertical Racer (Vanilla HTML5 Canvas Game)",
+  "private": true,
+  "author": "henrimory",
+  "license": "MIT",
+  "homepage": "https://github.com/henrimory/jogokart",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/henrimory/jogokart.git"
+  },
+  "bugs": {
+    "url": "https://github.com/henrimory/jogokart/issues"
+  },
+  "keywords": [
+    "game",
+    "canvas",
+    "arcade",
+    "mario-kart",
+    "html5",
+    "vanilla-js"
+  ],
+  "scripts": {
+    "start": "npx --yes http-server -p 8080 -c-1 .",
+    "serve": "npx --yes live-server --port=8080 .",
+    "lint:html": "npx --yes htmlhint index.html",
+    "deploy:gh-pages": "npx --yes gh-pages -d ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,93 @@
+# ============================================================================
+# JOGOKART - GITIGNORE
+# Stack: Static HTML5/CSS/JS (Vanilla, no build tool)
+# ============================================================================
+
+# ---- OS / Editor cruft ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.classpath
+.settings/
+nbproject/
+nb-configuration.xml
+
+# ---- Logs ----
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---- Environment / Secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+secrets/
+credentials/
+
+# ---- Node / npm (se houver package.json local) ----
+node_modules/
+jspm_packages/
+.npm/
+.eslintcache
+.stylelintcache
+.parcel-cache
+.cache/
+
+# ---- Build / Dist (geralmente ignorado, exceto se repo for só dist) ----
+dist/
+build/
+out/
+*.min.js
+*.min.css
+!js/**/*.min.js
+!index.css.min
+
+# ---- Coverage / Tests ----
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+
+# ---- Temporary files ----
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# ---- Local server / static deploy ----
+.firebase/
+.netlify/
+.vercel/
+.surge/
+
+# ---- Agent / tooling local (não versionar) ----
+.agents/
+.opencode/
+.mcp.json
+
+# ---- Personal notes ----
+TODO.local.md
+NOTES.local.md
